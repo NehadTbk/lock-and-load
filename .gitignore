@@ -1,0 +1,10 @@
+# dataset files
+*.csv
+games_metadata.json
+
+# passwords
+.env
+pgpass.conf
+
+# small sample for the hand-in
+!sample/*.csv
